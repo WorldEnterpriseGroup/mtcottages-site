@@ -1,0 +1,229 @@
+{
+  "homes": [
+    {
+      "id": "frederick",
+      "name": "Frederick Cottage",
+      "town": "Marietta",
+      "state": "OH",
+      "url": "https://mtcottages.com/marietta/frederick/",
+      "bedrooms": 3,
+      "bathrooms": 1,
+      "beds": [
+        "king",
+        "double",
+        "queen"
+      ],
+      "sleeps": 6,
+      "terms": {
+        "monthlyRate": {
+          "status": "guide",
+          "value": 2575
+        },
+        "deposit": {
+          "status": "confirm"
+        },
+        "minimumStay": {
+          "status": "listed",
+          "value": "30 days"
+        },
+        "utilities": {
+          "status": "confirmed",
+          "value": "Included"
+        },
+        "pets": {
+          "status": "confirmed",
+          "value": "No pets"
+        },
+        "availableFrom": {
+          "status": "confirmed",
+          "value": "2026-12-26"
+        }
+      }
+    },
+    {
+      "id": "broad",
+      "name": "Broad Cottage",
+      "town": "Parkersburg",
+      "state": "WV",
+      "url": "https://mtcottages.com/parkersburg/broad-cottage/",
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "beds": [
+        "queen",
+        "pull-out couch"
+      ],
+      "sleeps": null,
+      "terms": {
+        "monthlyRate": {
+          "status": "confirmed",
+          "value": 1875
+        },
+        "deposit": {
+          "status": "confirmed",
+          "value": 300
+        },
+        "minimumStay": {
+          "status": "listed",
+          "value": "30 days"
+        },
+        "utilities": {
+          "status": "listed",
+          "value": "Included"
+        },
+        "pets": {
+          "status": "confirmed",
+          "value": "No pets"
+        },
+        "availableFrom": {
+          "status": "confirmed",
+          "value": "2026-12-26"
+        },
+        "cleaningFee": {
+          "status": "listed",
+          "value": 300
+        }
+      }
+    },
+    {
+      "id": "buck",
+      "name": "Buck Cottage",
+      "town": "Parkersburg",
+      "state": "WV",
+      "url": "https://mtcottages.com/parkersburg/buck-cottage/",
+      "bedrooms": 1,
+      "bathrooms": null,
+      "beds": null,
+      "sleeps": null,
+      "terms": {
+        "monthlyRate": {
+          "status": "guide",
+          "value": 1895
+        },
+        "deposit": {
+          "status": "confirm"
+        },
+        "minimumStay": {
+          "status": "listed",
+          "value": "One month"
+        },
+        "utilities": {
+          "status": "confirmed",
+          "value": "Included"
+        },
+        "pets": {
+          "status": "confirmed",
+          "value": "No pets"
+        },
+        "availableFrom": {
+          "status": "confirm"
+        }
+      }
+    },
+    {
+      "id": "oak",
+      "name": "Oak Cottage",
+      "town": "Parkersburg",
+      "state": "WV",
+      "url": "https://mtcottages.com/parkersburg/oak-cottage/",
+      "bedrooms": 3,
+      "bathrooms": null,
+      "beds": null,
+      "sleeps": null,
+      "terms": {
+        "monthlyRate": {
+          "status": "confirmed",
+          "value": 2585
+        },
+        "deposit": {
+          "status": "confirm"
+        },
+        "minimumStay": {
+          "status": "listed",
+          "value": "One month"
+        },
+        "utilities": {
+          "status": "listed",
+          "value": "Included"
+        },
+        "pets": {
+          "status": "confirmed",
+          "value": "No pets"
+        },
+        "availableFrom": {
+          "status": "confirmed",
+          "value": "2027-06-10"
+        }
+      }
+    },
+    {
+      "id": "virginia",
+      "name": "Virginia Cottage",
+      "town": "Ravenswood",
+      "state": "WV",
+      "url": "https://mtcottages.com/ravenswood/virginia-cottage/",
+      "bedrooms": 2,
+      "bathrooms": null,
+      "beds": null,
+      "sleeps": null,
+      "terms": {
+        "monthlyRate": {
+          "status": "guide",
+          "value": 2295
+        },
+        "deposit": {
+          "status": "confirm"
+        },
+        "minimumStay": {
+          "status": "listed",
+          "value": "One month"
+        },
+        "utilities": {
+          "status": "confirmed",
+          "value": "Included"
+        },
+        "pets": {
+          "status": "confirmed",
+          "value": "No pets"
+        },
+        "availableFrom": {
+          "status": "confirm"
+        }
+      }
+    },
+    {
+      "id": "henrietta",
+      "name": "Henrietta Cottage",
+      "town": "Ravenswood",
+      "state": "WV",
+      "url": "https://mtcottages.com/ravenswood/henrietta-cottage/",
+      "bedrooms": 2,
+      "bathrooms": null,
+      "beds": null,
+      "sleeps": null,
+      "terms": {
+        "monthlyRate": {
+          "status": "guide",
+          "value": 2295
+        },
+        "deposit": {
+          "status": "confirm"
+        },
+        "minimumStay": {
+          "status": "confirmed",
+          "value": "One month"
+        },
+        "utilities": {
+          "status": "confirmed",
+          "value": "Included"
+        },
+        "pets": {
+          "status": "confirmed",
+          "value": "No pets"
+        },
+        "availableFrom": {
+          "status": "confirm"
+        }
+      }
+    }
+  ]
+}

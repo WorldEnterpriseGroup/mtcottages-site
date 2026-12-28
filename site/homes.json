@@ -224,6 +224,38 @@
           "status": "confirm"
         }
       }
+    },
+    {
+      "id": "one-bedroom-apartment",
+      "name": "One-bedroom apartment",
+      "town": "Parkersburg",
+      "state": "WV",
+      "url": "https://mtcottages.com/parkersburg/one-bedroom-apartment/",
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "beds": null,
+      "sleeps": null,
+      "terms": {
+        "monthlyRate": {
+          "status": "confirm"
+        },
+        "deposit": {
+          "status": "confirm"
+        },
+        "minimumStay": {
+          "status": "confirm"
+        },
+        "utilities": {
+          "status": "confirm"
+        },
+        "pets": {
+          "status": "confirm"
+        },
+        "availableFrom": {
+          "status": "confirmed",
+          "value": "2026-12-26"
+        }
+      }
     }
   ]
 }

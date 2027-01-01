@@ -38,6 +38,12 @@
           "status": "confirmed",
           "value": "2026-12-26"
         }
+      },
+      "display": {
+        "town": "Marietta, OH",
+        "size": "three bedrooms",
+        "rate": "$2,575/month guide",
+        "available": "Available now"
       }
     },
     {
@@ -82,6 +88,12 @@
           "status": "listed",
           "value": 300
         }
+      },
+      "display": {
+        "town": "Parkersburg, WV",
+        "size": "one bedroom",
+        "rate": "$1,875/month",
+        "available": "Available now"
       }
     },
     {
@@ -117,6 +129,12 @@
         "availableFrom": {
           "status": "confirm"
         }
+      },
+      "display": {
+        "town": "Parkersburg, WV",
+        "size": "one bedroom",
+        "rate": "$1,895/month guide",
+        "available": "Dates on inquiry"
       }
     },
     {
@@ -153,6 +171,12 @@
           "status": "confirmed",
           "value": "2027-06-10"
         }
+      },
+      "display": {
+        "town": "Parkersburg, WV",
+        "size": "three bedrooms",
+        "rate": "$2,585/month",
+        "available": "Available June 10, 2027"
       }
     },
     {
@@ -188,6 +212,12 @@
         "availableFrom": {
           "status": "confirm"
         }
+      },
+      "display": {
+        "town": "Ravenswood, WV",
+        "size": "two bedrooms",
+        "rate": "$2,295/month guide",
+        "available": "Dates on inquiry"
       }
     },
     {
@@ -223,6 +253,12 @@
         "availableFrom": {
           "status": "confirm"
         }
+      },
+      "display": {
+        "town": "Ravenswood, WV",
+        "size": "two bedrooms",
+        "rate": "$2,295/month guide",
+        "available": "Dates on inquiry"
       }
     },
     {
@@ -255,6 +291,12 @@
           "status": "confirmed",
           "value": "2026-12-26"
         }
+      },
+      "display": {
+        "town": "Parkersburg, WV",
+        "size": "one bedroom",
+        "rate": "Rate on inquiry",
+        "available": "Available now"
       }
     }
   ]
